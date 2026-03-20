@@ -1,0 +1,752 @@
+@import "tailwindcss";
+
+.like{
+  background-color: #2e66c1;
+}
+.admin_card {
+
+  display: flex;                /* flex */
+  flex-direction: column;       /* flex-col */
+  gap: 0.75rem;                 /* gap-3 = 12px */
+  margin: auto;                 /* m-auto (center block element) */
+  align-items: flex-start;      /* items-start */
+  padding: 2rem;                /* p-8 = 32px */
+  min-width: 380px;             /* min-w-[380px] */
+  
+  border: 1px solid #e5e7eb;    /* border (light gray default) */
+  border-radius: 0.75rem;       /* rounded-xl = 12px */
+  color: #5E5E5E;               /* text-[#5E5E5E] */
+  font-size: 0.875rem;          /* text-sm */
+  
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),
+              0 4px 6px -2px rgba(0,0,0,0.05); /* shadow-lg */
+}
+
+@media (min-width: 640px) {      /* sm breakpoint */
+  .admin_card {
+    min-width: 24rem;           /* sm:min-w-96 = 96 × 0.25rem = 24rem (384px) */
+  }
+}
+
+.admin_div {
+  min-height: 80vh;      /* min-h-[80vh] */
+  display: flex;         /* flex */
+  align-items: center;   /* items-center (vertical centering) */
+}
+
+.title_admin {
+  font-size: 1.5rem;   /* text-2xl = 24px */
+  font-weight: 600;    /* font-semibold */
+  margin: auto;        /* m-auto (centers block element inside flex/grid parent) */
+}
+
+.input_admin {
+  border: 1px solid #DADADA;  /* border with custom color */
+  border-radius: 0.25rem;     /* rounded = 4px */
+  width: 100%;                /* w-full */
+  padding: 0.5rem;            /* p-2 = 8px */
+  margin-top: 0.25rem;        /* mt-1 = 4px */
+}
+
+.button_admin {
+  background-color: #0853cc;  /* Tailwind's blue-500 */
+  color: white;               /* text-white */
+  width: 100%;                /* w-full */
+  padding-top: 0.5rem;        /* py-2 = 8px */
+  padding-bottom: 0.5rem;
+  border-radius: 0.375rem;    /* rounded-md = 6px */
+  font-size: 1rem;            /* text-base = 16px */
+}
+
+.link_admin {
+  color: #084dbc;      /* Tailwind blue-500 */
+  text-decoration: underline; 
+  cursor: pointer;
+}
+
+.blue{
+    color:rgb(60, 60, 200);
+}
+
+.width_admin{
+    width: 100%;
+}
+
+.header_navbar {
+ width: 100%;
+  height: 60px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+
+
+.inline-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+}
+
+.box_navbar {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;        /* default */
+}
+
+
+
+
+.admin_here {
+   font-size: 13px;
+  color: #5f6368;
+  border: 1px solid #d1d1d1;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-weight: 500;
+  background-color: #fff;
+}
+
+.your-class-is-this {
+  width: 260px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;   /* 🔥 THIS FIXES HIDDEN ITEMS */
+  overflow-x: hidden;
+
+  z-index: 100;
+}
+
+.your-class-here{
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 6px 14px rgba(79, 70, 229, 0.25);
+
+  
+}
+
+.your-class-here:hover {
+   background: linear-gradient(135deg, #4338ca, #3730a3);
+   transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(79, 70, 229, 0.35);
+}
+
+
+.nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 20px;
+
+  text-decoration: none;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+
+  border-left: 3px solid transparent;
+  box-sizing: border-box;
+}
+
+.nav-item:hover {
+  background-color: #f1f5ff;
+}
+
+.nav-item.active {
+  background-color: #eef2ff;
+  border-left: 3px solid #4f46e5;
+}
+
+
+
+.nav-item img {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.nav-item p {
+  margin: 0;
+  white-space: nowrap;
+}
+
+
+
+.nav-item.active img {
+  opacity: 1;
+}
+
+
+
+/* Active state */
+
+.current {
+  width: 100%;             /* w-full */
+  flex: 1;                 /* lg:flex-1 (applied only on large screens) */
+  display: flex;           /* flex */
+  flex-direction: column;  /* flex-col */
+  gap: 2px;            /* gap-1 → 4px */
+}
+
+/* Apply flex: 1 on large screens (≥1024px) */
+@media (min-width: 1024px) {
+  .current {
+    flex: 1;
+  }
+}
+
+.content{
+ font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 25px;
+
+}
+
+.pixel{
+  padding-left: 3px;
+  padding-right: 3px;
+  
+ 
+}
+
+.add-margin{
+  margin-top: 3px;
+  margin-bottom: 4px;
+}
+
+.adding{
+  margin-left: 260px; /* push form beside sidebar */
+  padding: 30px 40px;
+  min-height: 100vh;
+  background-color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+
+.my-linking {
+  background-color: rgb(67, 67, 225); /* bg-primary → depends on your theme color */
+  padding-left: 30px;             /* px-10 → 40px */
+  padding-right: 30px;
+  padding-top: 15px;             /* py-3 → 12px */
+  padding-bottom: 15px;
+  margin-top: 16px;                 /* mt-4 → 16px */
+  color: white;                     /* text-white */
+  border-radius: 9999px;            /* rounded-full */
+}
+
+
+
+
+
+
+.class-why {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.my-add-doctor {
+  background: #fff;
+  border-radius: 10px;
+  padding: 35px 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.my-flex-container-add {
+  display: flex;                 /* flex */
+  align-items: center;           /* items-center */
+  gap: 20px;                     /* gap-4 -> 16px = 1rem */
+  margin-bottom: 22px;        /* mb-5 -> 20px = 1.25rem */
+  color: #6b7280;                /* text-gray-500 */
+}
+
+.my-flex-container-add p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+
+.my-button-add-doctor {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  background-color: #f3f4f6;
+}
+
+.my-container-add-doctor {
+  display: flex;                 /* flex */
+  flex-direction: column;        /* flex-col */
+  flex-wrap: wrap;
+  align-items: flex-start;       /* items-start */
+  gap: 40px;                   /* gap-10 -> 40px = 2.5rem */
+  color: #4b5563;                /* text-gray-600 */
+}
+
+/* lg:flex-row (applies at 1024px and above) */
+@media (min-width: 1024px) {
+  .my-container-add-doctor {
+    flex-direction: row;
+  }
+}
+
+.my-add {
+ flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* lg:flex-1 (applies at 1024px and above) */
+
+
+.my-addition {
+  flex: 1 1 0%;            /* flex-1 */
+  display: flex;           /* flex */
+  flex-direction: column;  /* flex-col */
+  gap: 0.25rem;            /* gap-1 -> 4px */
+}
+
+.doctor-list-div {
+  margin-left: 260px; /* push beside sidebar */
+  padding: 30px 40px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  width: 1000px;
+}
+
+@media (max-width: 900px) {
+  .doctor-list-div {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .my {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .my-life {
+    height: 180px;
+  }
+}
+
+.doctor_appoint {
+  margin-left: 260px; /* sidebar width */
+  padding: 20px 30px;
+  width: calc(100% - 260px);
+  box-sizing: border-box;
+}
+
+.doctor_list {
+  margin-bottom: 0.75rem;  /* mb-3 → 3 × 0.25rem = 0.75rem (12px) */
+  font-size: 1.125rem;     /* text-lg → 18px */
+  font-weight: 500;        /* font-medium */
+}
+
+.doctor_add {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+
+  max-height: 80vh;
+  overflow-y: auto;
+  overflow-x: auto; /* 🔥 THIS FIXES CUTTING */
+}
+
+.element_doctor {
+  display: grid;
+  grid-template-columns:
+    1fr  /* patient */
+    0.6fr /* age */
+    2fr  /* date */
+    2.5fr /* doctor */
+    1fr  /* fees */
+    1fr; /* action */
+
+  padding: 12px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 600;
+  color: #374151;
+  background-color: #f9fafb;
+}
+
+/* sm breakpoint (≥ 640px) */
+@media (min-width: 640px) {
+  .element_doctor {
+    display: grid;               /* sm:grid */
+    grid-template-columns: 
+      0.5fr 3fr 1fr 3fr 3fr 1fr 1fr; /* grid-cols-[...] */
+    grid-auto-flow: column;      /* grid-flow-col */
+  }
+}
+
+
+.doctor_appointment {
+  display: grid;
+  grid-template-columns:
+    1fr
+    0.6fr
+    2fr
+    2.5fr
+    1fr
+    1fr;
+
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+}
+
+.doctor_appointment:hover {
+  background-color: #f9fafb;
+}
+
+/* hover:bg-gray-50 */
+.doctor_appointment :hover {
+  background-color: #f9fafb;
+}
+
+/* max-sm:gap-2  (≤ 639px) */
+@media (max-width: 639px) {
+  .doctor_appointment {
+    gap: 0.5rem;                  /* gap-2 */
+  }
+}
+
+@media (max-width: 900px) {
+  .your-class-is-this {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .doctor_appoint {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .element_doctor,
+  .doctor_appointment {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 8px;
+  }
+}
+
+/* sm:grid and sm:grid-cols[...] (≥ 640px) */
+@media (min-width: 640px) {
+  .doctor_appointment  {
+    display: grid;
+    grid-template-columns:
+      0.5fr 3fr 1fr 3fr 3fr 1fr 1fr;
+  }
+}
+
+.doctors_add {
+  display: block; /* default (or jo bhi chahiye) */
+}
+
+/* max-sm → screen width ≤ 639px */
+@media (max-width: 639px) {
+  .doctors_add {
+    display: none;
+  }
+}
+
+.error,
+.bug {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.error p,
+.bug p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app_app {
+  width: 2rem;            /* w-8 → 8 × 0.25rem = 2rem (32px) */
+  border-radius: 9999px;  /* rounded-full */
+}
+
+.element_adding {
+  display: block; /* or whatever default display you want */
+}
+
+/* max-sm → screens ≤ 639px */
+@media (max-width: 639px) {
+  .element_adding {
+    display: none;
+  }
+}
+/* 
+.bug {
+  display: flex;        /* flex */
+
+
+.appreciate {
+  width: 2rem;               /* w-8 → 8 × 0.25rem = 2rem (32px) */
+  border-radius: 9999px;     /* rounded-full */
+  background-color: #e5e7eb; /* bg-gray-200 */
+}
+
+.element {
+  color: #f87171;        /* text-red-400 */
+  font-size: 0.875rem;   /* text-sm → 14px */
+  font-weight: 500;      /* font-medium */
+}
+
+.element_error{
+  width: 10px;
+  cursor: pointer;
+}
+
+.my-doctor-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.my-life {
+ width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #f3f4f6;
+}
+
+/* group-hover:bg-blue */
+.my-doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.my-text-add {
+  font-weight: 600;
+  font-size: 15px;
+  color: #111827;
+  margin-bottom: 4px;
+
+}
+
+.my-text-way {
+   font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.my-add-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.my-add-input input[type="checkbox"] {
+  accent-color: #4f46e5;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.my-add-input p {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.my{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.minimum{
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 25px;
+}
+
+
+/* ===== DASHBOARD CARDS ===== */
+.dashboard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #fff;
+  padding: 16px;
+
+  width: 260px;        /* 🔥 FIXED */
+  min-width: 260px;
+  max-width: 260px;
+
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+
+  transition: transform 0.2s ease;
+}
+
+.dashboard:hover {
+  transform: translateY(-2px);
+}
+
+.dashboard * {
+  box-sizing: border-box;
+}
+
+
+
+.dash {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.dash_dash {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ===== DASHBOARD WRAPPER ===== */
+.dashboard_cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ===== ICON SIZE ===== */
+.width {
+  width: 32px;              /* ✅ visible */
+  height: 32px;
+}
+
+/* ===== WHITE CONTAINER ===== */
+.white {
+  margin: 24px;
+  background: #ffffff;
+  /* border-radius: 10px; */
+  width: 100%;
+  overflow-y: auto;  
+}
+
+/* ===== LATEST BOOKINGS HEADER ===== */
+.element_dash {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.font {
+  font-weight: 700;
+  color: #111827;
+  display: inline-flex;
+}
+
+/* ===== BOOKINGS LIST ===== */
+.element_bug {
+  padding: 0.5rem 0;
+}
+
+/* ===== SINGLE BOOKING ROW ===== */
+.apple {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  padding: 0.75rem 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.apple:hover {
+  background-color: #f3f4f6;
+}
+
+/* ===== DOCTOR IMAGE ===== */
+.image {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ===== TEXT AREA ===== */
+.person {
+  flex: 1;
+  font-size: 0.875rem;
+}
+
+.element_debug {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+/* ===== MARGIN FIX ===== */
+
+
+/* dashboard root fix */
+.margin {
+  
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+
+  display: block;   /* 🔥 flex hata do */
+  box-sizing: border-box;
+
+}
+
+/* dashboard ke bahar kuch bhi leak na ho */
+.margin * {
+  box-sizing: border-box;
+}
